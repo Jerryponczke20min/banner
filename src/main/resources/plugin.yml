@@ -1,20 +1,14 @@
 name: BannerCreator
-version: 1.1.0
+version: '${version}'
 main: pl.ksawu.bannercreator.BannerCreatorPlugin
 api-version: '1.21'
 author: KSAWU23
-description: GUI editor for configurable server banners.
+description: Prosty edytor modeli 3D z BlockDisplay dla Paper 1.21.4
 commands:
   banner:
-    description: Opens the BannerCreator editor.
-    usage: /banner
-  banneradmin:
-    description: Opens the BannerCreator editor (admin).
-    usage: /banneradmin
+    description: Otwiera edytor BannerCreator 3D
+    usage: /banner <create|edit|menu|add|save|remove|list>
+    aliases: [bc]
 permissions:
   bannercreator.use:
-    description: Allows using BannerCreator.
-    default: true
-  bannercreator.admin:
-    description: Allows admin access to BannerCreator.
     default: op
